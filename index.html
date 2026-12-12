@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Horizon | Event Management</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Event Horizon</h1>
+        <p>Discover, Manage & Celebrate Events</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <h2>Find Events</h2>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search events by name or date..."
+            >
+        </section>
+
+        <!-- Add Event Form -->
+        <section class="form-section">
+            <h2>Add a New Event</h2>
+
+            <form id="eventForm">
+
+                <div class="form-group">
+                    <label for="eventName">Event Name</label>
+                    <input
+                        type="text"
+                        id="eventName"
+                        placeholder="Enter event name"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="eventDate">Event Date</label>
+                    <input
+                        type="date"
+                        id="eventDate"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="eventDescription">
+                        Event Description
+                    </label>
+                    <textarea
+                        id="eventDescription"
+                        placeholder="Describe your event..."
+                        rows="4"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="add-btn">
+                    + Add Event
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+        </section>
+
+        <!-- Events Display Section -->
+        <section class="events-section">
+            <h2>Upcoming & Past Events</h2>
+
+            <div id="eventList" class="event-list">
+                <!-- JavaScript will display events here -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            Created by Ilyas Ahmad Khan Lodhi |
+            &copy; 2026 Event Horizon
+        </p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

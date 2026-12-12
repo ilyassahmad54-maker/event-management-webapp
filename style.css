@@ -1,0 +1,282 @@
+
+/* ==============================
+   GENERAL STYLING
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+    background: linear-gradient(135deg, #171738, #6842a6);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 16px;
+    color: #e0d8f5;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.container {
+    max-width: 1100px;
+    width: 90%;
+    margin: 35px auto;
+}
+
+/* ==============================
+   SECTION HEADINGS
+============================== */
+
+section h2 {
+    color: #29234d;
+    margin-bottom: 18px;
+    font-size: 24px;
+}
+
+/* ==============================
+   SEARCH SECTION
+============================== */
+
+.search-section {
+    margin-bottom: 30px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5d5e5;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#searchInput:focus {
+    border-color: #6842a6;
+    box-shadow: 0 0 5px #b7a0dc;
+}
+
+/* ==============================
+   FORM SECTION
+============================== */
+
+.form-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    margin-bottom: 40px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d5d5e5;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #6842a6;
+    box-shadow: 0 0 5px #b7a0dc;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* ==============================
+   ADD EVENT BUTTON
+============================== */
+
+.add-btn {
+    background-color: #6842a6;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #4c2b83;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   MESSAGE
+============================== */
+
+#message {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* ==============================
+   EVENT CARDS
+============================== */
+
+.event-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.event-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 5px solid #6842a6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.event-card h3 {
+    color: #29234d;
+    margin-bottom: 10px;
+}
+
+.event-card p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Upcoming Events */
+
+.upcoming {
+    border-left-color: #20a36b;
+}
+
+/* Past Events */
+
+.past {
+    background-color: #e5e5e5;
+    border-left-color: #888;
+}
+
+.past h3,
+.past p {
+    color: #666;
+}
+
+/* ==============================
+   DELETE BUTTON
+============================== */
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 8px;
+}
+
+.delete-btn:hover {
+    background-color: #a71d2a;
+    transform: scale(1.04);
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    background-color: #171738;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 50px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .form-section {
+        padding: 18px;
+    }
+
+    .event-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .header {
+        padding: 30px 15px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+}
